@@ -1,6 +1,6 @@
 <div align="center">
 
-# ablitmodels
+# Multimodels
 
 **Every top AI model — plus uncensored ones — behind one API key.**
 
